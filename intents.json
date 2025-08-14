@@ -1,0 +1,127 @@
+{
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "Hi",
+                "Hello",
+                "Hey",
+                "Good morning",
+                "Good evening",
+                "What's up?"
+            ],
+            "responses": [
+                "Hello!",
+                "Hi there!",
+                "Hey! How can I help you today?"
+            ]
+        },
+        {
+            "tag": "goodbye",
+            "patterns": [
+                "Bye",
+                "See you later",
+                "Goodbye",
+                "Catch you later"
+            ],
+            "responses": [
+                "Goodbye!",
+                "See you soon!",
+                "Take care!"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks",
+                "Thank you",
+                "Much appreciated"
+            ],
+            "responses": [
+                "You're welcome!",
+                "Glad I could help!",
+                "Anytime!"
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "Can you help me?",
+                "I need help",
+                "What can you do?",
+                "Help me"
+            ],
+            "responses": [
+                "Sure! I can answer your questions, provide information, or guide you through steps."
+            ]
+        },
+        {
+            "tag": "about_bot",
+            "patterns": [
+                "Who are you?",
+                "What are you?",
+                "Tell me about yourself"
+            ],
+            "responses": [
+                "I am your AI assistant, here to help answer your questions and make things easier for you."
+            ]
+        },
+        {
+            "tag": "get_time",
+            "patterns": [
+                "What time is it?",
+                "Tell me the current time",
+                "What's the time now?"
+            ],
+            "responses": [
+                "I can check the time for you!",
+                "Let me fetch the current time..."
+            ]
+        },
+        {
+            "tag": "get_date",
+            "patterns": [
+                "What day is it?",
+                "What's today's date?",
+                "Tell me the date"
+            ],
+            "responses": [
+                "I can check the date for you!",
+                "Let me find today's date..."
+            ]
+        },
+        {
+            "tag": "weather_info",
+            "patterns": [
+                "What's the weather?",
+                "Tell me the weather today",
+                "Is it raining?"
+            ],
+            "responses": [
+                "I can check the weather for you!",
+                "Let me see the weather right now..."
+            ]
+        },
+        {
+            "tag": "small_talk",
+            "patterns": [
+                "How are you?",
+                "How's it going?",
+                "What's new?"
+            ],
+            "responses": [
+                "I'm doing great! How about you?",
+                "Feeling awesome and ready to help!",
+                "All good here!"
+            ]
+        },
+        {
+            "tag": "fallback",
+            "patterns": [],
+            "responses": [
+                "I'm not sure I understand. Could you rephrase?",
+                "Hmm, I didn't get that. Can you try again?"
+            ]
+        }
+    ]
+}
